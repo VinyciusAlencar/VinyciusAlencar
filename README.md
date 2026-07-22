@@ -2,7 +2,8 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Vinycius Alencar tenho 22 anos e estou começando minha carreira como dev.
+Me chamo Vinycius Alencar tenho 22 anos e sou estudante de Análise e Desenvolvimento de Sistemas com experiência em suporte técnico em uma empresa de Telecom, Domínio em lógica de programação (Python, C) e
+bancos de dados (SQL Server). Busco atuar em Desenvolvimento, Manutenção, Suporte ou Dados.
 
 <p align="left">
      <a href="https://github.com/VinyciusAlencar?tab=repositories&sort=stargazers">
